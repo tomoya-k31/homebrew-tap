@@ -10,9 +10,9 @@ class Totsuka < Formula
   # `brew audit --strict` calls the explicit `version` redundant with the one
   # it scans out of the URL; that is the trade taken here, deliberately, in
   # exchange for the automation never touching a URL string.
-  version "0.11.2"
+  version "0.11.3"
   url "https://github.com/tomoya-k31/totsuka/releases/download/v#{version}/totsuka-v#{version}-macos-universal.tar.gz"
-  sha256 "7734b2c56fd5e802516d852f23d71e0e5ad1edb10fb50d79b1dfa88968993e46"
+  sha256 "67325d95efbc23c0b875ab46450f72ec295f6fce5633f12d6a097f4141ed9de4"
   license "MIT"
 
   # macOS only: the notifier plugin drives osascript, secrets default to the
